@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Budget Veggie Stir Fry",
+    "currency": "EUR",
+    "diet": "vegetarian",
+    "servings": 2,
+    "items": [
+      {"name": "broccoli", "quantity": 300, "unit": "g", "unit_price": 0.01, "total_price": 3.0},
+      {"name": "carrot", "quantity": 200, "unit": "g", "unit_price": 0.006, "total_price": 1.2},
+      {"name": "tofu", "quantity": 250, "unit": "g", "unit_price": 0.012, "total_price": 3.0},
+      {"name": "soy sauce", "quantity": 50, "unit": "ml", "unit_price": 0.03, "total_price": 1.5},
+      {"name": "garlic", "quantity": 20, "unit": "g", "unit_price": 0.02, "total_price": 0.4}
+    ],
+    "average_item_price": 1.82,
+    "subtotal": 9.1,
+    "tax": 0.0,
+    "total": 9.1,
+    "notes": "Simple, balanced, and low cost."
+  },
+  {
+    "title": "Protein Oats Breakfast",
+    "currency": "EUR",
+    "diet": "high-protein",
+    "servings": 1,
+    "items": [
+      {"name": "rolled oats", "quantity": 80, "unit": "g", "unit_price": 0.01, "total_price": 0.8},
+      {"name": "milk", "quantity": 250, "unit": "ml", "unit_price": 0.004, "total_price": 1.0},
+      {"name": "peanut butter", "quantity": 30, "unit": "g", "unit_price": 0.025, "total_price": 0.75},
+      {"name": "banana", "quantity": 1, "unit": "pcs", "unit_price": 0.4, "total_price": 0.4}
+    ],
+    "average_item_price": 0.74,
+    "subtotal": 2.95,
+    "tax": 0.0,
+    "total": 2.95,
+    "notes": "Fast and filling with good protein and fiber."
+  },
+  {
+    "title": "Mediterranean Chickpea Salad",
+    "currency": "EUR",
+    "diet": "vegan",
+    "servings": 2,
+    "items": [
+      {"name": "canned chickpeas", "quantity": 400, "unit": "g", "unit_price": 0.006, "total_price": 2.4},
+      {"name": "tomato", "quantity": 250, "unit": "g", "unit_price": 0.01, "total_price": 2.5},
+      {"name": "cucumber", "quantity": 200, "unit": "g", "unit_price": 0.008, "total_price": 1.6},
+      {"name": "olive oil", "quantity": 30, "unit": "ml", "unit_price": 0.03, "total_price": 0.9},
+      {"name": "lemon", "quantity": 1, "unit": "pcs", "unit_price": 0.6, "total_price": 0.6}
+    ],
+    "average_item_price": 1.6,
+    "subtotal": 8.0,
+    "tax": 0.0,
+    "total": 8.0,
+    "notes": "Fresh, light, and budget-friendly."
+  }
+]

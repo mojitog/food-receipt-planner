@@ -1,0 +1,39 @@
+# Food Receipt Multi-Agent Planner
+
+A small LangChain + Ollama project that builds priced food receipts, critiques them, and explains why they fit the constraints.
+
+## Requirements
+- Python 3.10+
+- Ollama installed and running
+- Model available: hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
+
+## Setup
+```bash
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+## Run backend
+```bash
+uvicorn backend.app:app --reload
+```
+
+## Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Open http://localhost:5173
+
+## API
+- POST /api/receipt
+- GET /api/samples
+
+## Notes
+If the model is not pulled yet, run:
+```bash
+ollama run hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
+```
+![Alt text](1.jpg)
