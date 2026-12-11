@@ -14,7 +14,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 ## Run Application
-### backend
+### Backend
 ```bash
 uvicorn backend.app:app --reload
 ```
@@ -36,4 +36,5 @@ If the model is not pulled yet, run:
 ```bash
 ollama run hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
 ```
+## Demo Screenshots
 ![Alt text](1.jpg)
