@@ -37,4 +37,7 @@ If the model is not pulled yet, run:
 ollama run hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
 ```
 ## Demo Screenshots
-![Alt text](1.jpg)
+![Alt text](form.jpg)
+![Alt text](receipt.png)
+![Alt text](critic.png)
+![Alt text](explain.png)
