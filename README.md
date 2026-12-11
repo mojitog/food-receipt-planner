@@ -13,13 +13,13 @@ python -m venv .venv
 #source .venv/bin/activate  # for linux/mac 
 pip install -r requirements.txt
 ```
-
-## Run backend
+## Run Application
+### Run backend
 ```bash
 uvicorn backend.app:app --reload
 ```
 
-## Frontend
+### Frontend
 ```bash
 cd frontend
 npm install
