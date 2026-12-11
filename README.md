@@ -14,7 +14,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 ## Run Application
-### Run backend
+### backend
 ```bash
 uvicorn backend.app:app --reload
 ```
@@ -27,7 +27,7 @@ npm run dev
 ```
 Open http://localhost:5173
 
-## API
+## Available APIs
 - POST /api/receipt
 - GET /api/samples
 
