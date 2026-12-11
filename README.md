@@ -9,7 +9,8 @@ A small multi-stage LLM orchestration project that builds priced food receipts, 
 ## Setup
 ```bash
 python -m venv .venv
-.\.venv\Scripts\activate
+.\.venv\Scripts\activate    # for windows
+#source .venv/bin/activate  # for linux/mac 
 pip install -r requirements.txt
 ```
 
